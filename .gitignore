@@ -1,0 +1,22 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ASP.NET build
+bin/
+obj/
+
+# React build
+node_modules/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
